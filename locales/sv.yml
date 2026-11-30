@@ -5,3 +5,19 @@
 # https://translate.discourse.org/
 
 sv:
+  toolbar:
+    builder: "Lägg till platshållare"
+  builder:
+    errors:
+      no_key: "En nyckel måste anges."
+    title: "Lägg till platshållare"
+    insert: "Infoga"
+    key:
+      label: "Nyckel"
+      description: "Nyckeln =Nyckel= ersätts i inlägget."
+    description:
+      label: "Beskrivning"
+      description: "Beskrivning som visas i fältet när inget värde har angetts."
+    values:
+      label: "Standardvärden"
+      description: "Valfria värden för platshållaren. Om du anger flera visas de i en rullgardinsmeny."
